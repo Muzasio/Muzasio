@@ -3,11 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://muzasio.vercel.app"><img height="28" src="https://img.shields.io/badge/Portfolio-black?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/musa-nayyer/"><img height="28" src="https://img.shields.io/badge/LinkedIn-black?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
-  <a href="https://hashnode.com/@Muzasio"><img height="28" src="https://img.shields.io/badge/Hashnode-black?style=for-the-badge&logo=hashnode&logoColor=2962FF" alt="Hashnode" /></a>
-  <a href="https://orcid.org/0009-0001-5806-0458"><img height="28" src="https://img.shields.io/badge/ORCID-black?style=for-the-badge&logo=orcid&logoColor=A6CE39" alt="ORCID" /></a>
+  <a href="https://muzasio.vercel.app"><img height="30" src="https://img.shields.io/badge/Portfolio-muzasio.vercel.app%20%E2%86%97-d6002b?style=for-the-badge&labelColor=161b22&logo=vercel&logoColor=white" alt="Portfolio: muzasio.vercel.app (link)" /></a>
+  <a href="https://www.linkedin.com/in/musa-nayyer/"><img height="30" src="https://img.shields.io/badge/LinkedIn-musa--nayyer%20%E2%86%97-d6002b?style=for-the-badge&labelColor=161b22&logo=linkedin&logoColor=0A66C2" alt="LinkedIn: musa-nayyer (link)" /></a>
+  <a href="https://hashnode.com/@Muzasio"><img height="30" src="https://img.shields.io/badge/Hashnode-@Muzasio%20%E2%86%97-d6002b?style=for-the-badge&labelColor=161b22&logo=hashnode&logoColor=2962FF" alt="Hashnode: @Muzasio (link)" /></a>
+  <a href="https://orcid.org/0009-0001-5806-0458"><img height="30" src="https://img.shields.io/badge/ORCID-research_ID%20%E2%86%97-d6002b?style=for-the-badge&labelColor=161b22&logo=orcid&logoColor=A6CE39" alt="ORCID: research ID (link)" /></a>
 </p>
+
+<br />
 
 <p align="center">
   <img height="30" src="https://img.shields.io/badge/Python-black?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
