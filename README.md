@@ -3,6 +3,13 @@
 </p>
 
 <p align="center">
+  <a href="https://muzasio.vercel.app"><img height="28" src="https://img.shields.io/badge/Portfolio-black?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/musa-nayyer/"><img height="28" src="https://img.shields.io/badge/LinkedIn-black?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+  <a href="https://hashnode.com/@Muzasio"><img height="28" src="https://img.shields.io/badge/Hashnode-black?style=for-the-badge&logo=hashnode&logoColor=2962FF" alt="Hashnode" /></a>
+  <a href="https://orcid.org/0009-0001-5806-0458"><img height="28" src="https://img.shields.io/badge/ORCID-black?style=for-the-badge&logo=orcid&logoColor=A6CE39" alt="ORCID" /></a>
+</p>
+
+<p align="center">
   <img height="30" src="https://img.shields.io/badge/Python-black?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
   <img height="30" src="https://img.shields.io/badge/Bash-black?style=for-the-badge&logo=gnubash&logoColor=4EAA25" alt="Bash" />
   <img height="30" src="https://img.shields.io/badge/Rust-black?style=for-the-badge&logo=rust&logoColor=DEA584" alt="Rust" />
