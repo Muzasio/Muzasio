@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/Muzasio/Muzasio/output/about-animated.svg?ts=46052718679" alt="About me: security learner focused on SOC and blue team, Python and Bash automation for Linux" />
+  <img width="100%" src="https://raw.githubusercontent.com/Muzasio/Muzasio/output/about-animated.svg?ts=46137596274" alt="About me: security learner focused on SOC and blue team, Python and Bash automation for Linux" />
 </p>
 
 <p align="center">
@@ -25,13 +25,13 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/Muzasio/Muzasio/output/status-panel.svg?ts=46052718679" alt="Currently working on" />
+  <img width="100%" src="https://raw.githubusercontent.com/Muzasio/Muzasio/output/status-panel.svg?ts=46137596274" alt="Currently working on" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/Muzasio/Muzasio/output/repo-timeline.svg?ts=46052718679" alt="Weekly commit activity per repository" />
+  <img width="100%" src="https://raw.githubusercontent.com/Muzasio/Muzasio/output/repo-timeline.svg?ts=46137596274" alt="Weekly commit activity per repository" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/Muzasio/Muzasio/output/repo-snake.svg?ts=46052718679" alt="Animated map of public repositories" />
+  <img width="100%" src="https://raw.githubusercontent.com/Muzasio/Muzasio/output/repo-snake.svg?ts=46137596274" alt="Animated map of public repositories" />
 </p>
