@@ -28,16 +28,13 @@
 <line x1="1104.9" y1="70" x2="1104.9" y2="592" stroke="#1c232b" stroke-width="1"/>
 <circle cx="20" cy="79.0" r="3" fill="#3572A5"/>
 <text x="30" y="83.0" font-size="10.5" fill="#c9d1d9">junk-remover</text>
-<rect x="1178.1" y="77.0" width="15.0" height="10" rx="2.0" fill="#72393a"/>
 <circle cx="20" cy="99.0" r="3" fill="#3572A5"/>
 <text x="30" y="103.0" font-size="10.5" fill="#c9d1d9">SSH-Deck</text>
-<rect x="1123.2" y="97.0" width="15.0" height="10" rx="2.0" fill="#7e3b3b"/>
 <rect x="1141.5" y="97.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <rect x="1159.8" y="97.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <rect x="1178.1" y="97.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <circle cx="20" cy="119.0" r="3" fill="#dea584"/>
 <text x="30" y="123.0" font-size="10.5" fill="#c9d1d9">script-verifier</text>
-<rect x="1086.6" y="117.0" width="15.0" height="10" rx="2.0" fill="#72393a"/>
 <rect x="1104.9" y="117.0" width="15.0" height="10" rx="2.0" fill="#72393a"/>
 <rect x="1123.2" y="117.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <rect x="1141.5" y="117.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
@@ -45,7 +42,6 @@
 <rect x="1178.1" y="117.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <circle cx="20" cy="139.0" r="3" fill="#3572A5"/>
 <text x="30" y="143.0" font-size="10.5" fill="#c9d1d9">speed-box</text>
-<rect x="1086.6" y="137.0" width="15.0" height="10" rx="2.0" fill="#763a3a"/>
 <rect x="1104.9" y="137.0" width="15.0" height="10" rx="2.0" fill="#72393a"/>
 <rect x="1123.2" y="137.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <rect x="1141.5" y="137.0" width="15.0" height="10" rx="2.0" fill="#6e3839"/>
@@ -53,7 +49,6 @@
 <rect x="1178.1" y="137.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <circle cx="20" cy="159.0" r="3" fill="#3572A5"/>
 <text x="30" y="163.0" font-size="10.5" fill="#c9d1d9">chat-autoreply</text>
-<rect x="1086.6" y="157.0" width="15.0" height="10" rx="2.0" fill="#72393a"/>
 <rect x="1104.9" y="157.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <rect x="1123.2" y="157.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <rect x="1141.5" y="157.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
@@ -61,7 +56,6 @@
 <rect x="1178.1" y="157.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <circle cx="20" cy="179.0" r="3" fill="#3572A5"/>
 <text x="30" y="183.0" font-size="10.5" fill="#c9d1d9">game-toolkit</text>
-<rect x="1068.3" y="177.0" width="15.0" height="10" rx="2.0" fill="#7e3b3b"/>
 <rect x="1086.6" y="177.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <rect x="1104.9" y="177.0" width="15.0" height="10" rx="2.0" fill="#72393a"/>
 <rect x="1123.2" y="177.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
@@ -70,7 +64,6 @@
 <rect x="1178.1" y="177.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <circle cx="20" cy="199.0" r="3" fill="#3572A5"/>
 <text x="30" y="203.0" font-size="10.5" fill="#c9d1d9">flat-net</text>
-<rect x="1050.0" y="197.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <rect x="1068.3" y="197.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <rect x="1086.6" y="197.0" width="15.0" height="10" rx="2.0" fill="#72393a"/>
 <rect x="1104.9" y="197.0" width="15.0" height="10" rx="2.0" fill="#6e3839"/>
@@ -80,7 +73,6 @@
 <rect x="1178.1" y="197.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <circle cx="20" cy="219.0" r="3" fill="#3572A5"/>
 <text x="30" y="223.0" font-size="10.5" fill="#c9d1d9">docmap</text>
-<rect x="1050.0" y="217.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <rect x="1068.3" y="217.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <rect x="1086.6" y="217.0" width="15.0" height="10" rx="2.0" fill="#72393a"/>
 <rect x="1104.9" y="217.0" width="15.0" height="10" rx="2.0" fill="#6e3839"/>
@@ -90,7 +82,6 @@
 <rect x="1178.1" y="217.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <circle cx="20" cy="239.0" r="3" fill="#e34c26"/>
 <text x="30" y="243.0" font-size="10.5" fill="#c9d1d9">CVAF-Research</text>
-<rect x="995.1" y="237.0" width="15.0" height="10" rx="2.0" fill="#9a403e"/>
 <rect x="1013.4" y="237.0" width="15.0" height="10" rx="2.0" fill="#72393a"/>
 <rect x="1031.7" y="237.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <rect x="1050.0" y="237.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
@@ -103,7 +94,6 @@
 <rect x="1178.1" y="237.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <circle cx="20" cy="259.0" r="3" fill="#C1F12E"/>
 <text x="30" y="263.0" font-size="10.5" fill="#c9d1d9">Windows-It</text>
-<rect x="995.1" y="257.0" width="15.0" height="10" rx="2.0" fill="#72393a"/>
 <rect x="1013.4" y="257.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <rect x="1031.7" y="257.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <rect x="1050.0" y="257.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
@@ -116,7 +106,6 @@
 <rect x="1178.1" y="257.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <circle cx="20" cy="279.0" r="3" fill="#3572A5"/>
 <text x="30" y="283.0" font-size="10.5" fill="#c9d1d9">muzdaw</text>
-<rect x="903.6" y="277.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <rect x="921.9" y="277.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <rect x="940.2" y="277.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <rect x="958.5" y="277.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
@@ -134,7 +123,6 @@
 <rect x="1178.1" y="277.0" width="15.0" height="10" rx="2.0" fill="#6e3839"/>
 <circle cx="20" cy="299.0" r="3" fill="#3572A5"/>
 <text x="30" y="303.0" font-size="10.5" fill="#c9d1d9">frame-extractor</text>
-<rect x="885.3" y="297.0" width="15.0" height="10" rx="2.0" fill="#96403e"/>
 <rect x="903.6" y="297.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <rect x="921.9" y="297.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <rect x="940.2" y="297.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
@@ -153,7 +141,6 @@
 <rect x="1178.1" y="297.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <circle cx="20" cy="319.0" r="3" fill="#484f58"/>
 <text x="30" y="323.0" font-size="10.5" fill="#c9d1d9">per-app-vpn-linux</text>
-<rect x="830.4" y="317.0" width="15.0" height="10" rx="2.0" fill="#763a3a"/>
 <rect x="848.7" y="317.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <rect x="867.0" y="317.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <rect x="885.3" y="317.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
@@ -175,7 +162,6 @@
 <rect x="1178.1" y="317.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <circle cx="20" cy="339.0" r="3" fill="#89e051"/>
 <text x="30" y="343.0" font-size="10.5" fill="#c9d1d9">android</text>
-<rect x="812.1" y="337.0" width="15.0" height="10" rx="2.0" fill="#763a3a"/>
 <rect x="830.4" y="337.0" width="15.0" height="10" rx="2.0" fill="#6e3839"/>
 <rect x="848.7" y="337.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <rect x="867.0" y="337.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
@@ -198,7 +184,6 @@
 <rect x="1178.1" y="337.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <circle cx="20" cy="359.0" r="3" fill="#484f58"/>
 <text x="30" y="363.0" font-size="10.5" fill="#c9d1d9">cachy-os</text>
-<rect x="812.1" y="357.0" width="15.0" height="10" rx="2.0" fill="#9e413f"/>
 <rect x="830.4" y="357.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <rect x="848.7" y="357.0" width="15.0" height="10" rx="2.0" fill="#6e3839"/>
 <rect x="867.0" y="357.0" width="15.0" height="10" rx="2.0" fill="#763a3a"/>
@@ -221,7 +206,6 @@
 <rect x="1178.1" y="357.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <circle cx="20" cy="379.0" r="3" fill="#3572A5"/>
 <text x="30" y="383.0" font-size="10.5" fill="#c9d1d9">gdl2pdf</text>
-<rect x="793.8" y="377.0" width="15.0" height="10" rx="2.0" fill="#7a3b3b"/>
 <rect x="812.1" y="377.0" width="15.0" height="10" rx="2.0" fill="#6e3839"/>
 <rect x="830.4" y="377.0" width="15.0" height="10" rx="2.0" fill="#72393a"/>
 <rect x="848.7" y="377.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
@@ -245,7 +229,6 @@
 <rect x="1178.1" y="377.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <circle cx="20" cy="399.0" r="3" fill="#484f58"/>
 <text x="30" y="403.0" font-size="10.5" fill="#c9d1d9">Lab-System-Logs</text>
-<rect x="592.5" y="397.0" width="15.0" height="10" rx="2.0" fill="#7e3b3b"/>
 <rect x="610.8" y="397.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <rect x="629.1" y="397.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <rect x="647.4" y="397.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
@@ -280,7 +263,6 @@
 <rect x="1178.1" y="397.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <circle cx="20" cy="419.0" r="3" fill="#3572A5"/>
 <text x="30" y="423.0" font-size="10.5" fill="#c9d1d9">Video-Caption-generator</text>
-<rect x="519.3" y="417.0" width="15.0" height="10" rx="2.0" fill="#823c3b"/>
 <rect x="537.6" y="417.0" width="15.0" height="10" rx="2.0" fill="#6e3839"/>
 <rect x="555.9" y="417.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <rect x="574.2" y="417.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
@@ -532,7 +514,7 @@
 <rect x="1123.2" y="497.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <rect x="1141.5" y="497.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
 <rect x="1159.8" y="497.0" width="15.0" height="10" rx="2.0" fill="#923f3d"/>
-<rect x="1178.1" y="497.0" width="15.0" height="10" rx="2.0" fill="#6e3839"/>
+<rect x="1178.1" y="497.0" width="15.0" height="10" rx="2.0" fill="#72393a"/>
 <circle cx="20" cy="519.0" r="3" fill="#89e051"/>
 <text x="30" y="523.0" font-size="10.5" fill="#c9d1d9">kvm-backup-manager</text>
 <rect x="244.8" y="517.0" width="15.0" height="10" rx="2.0" fill="#161c22"/>
