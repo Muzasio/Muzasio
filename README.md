@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/Muzasio/Muzasio/output/about-animated.svg?ts=47817876259" alt="About me: security learner focused on SOC and blue team, Python and Bash automation for Linux" />
+  <img width="100%" src="https://raw.githubusercontent.com/Muzasio/Muzasio/output/about-animated.svg?ts=47817876259" alt="About me: security reseacher focused on SOC and blue team, Python and Bash automation for Linux" />
 </p>
 
 <p align="center">
