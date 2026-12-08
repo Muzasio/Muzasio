@@ -1,0 +1,11 @@
+# This file is uploaded and public: generic lines only.
+
+# Local secrets, never uploaded
+.env
+
+# Editor and OS junk
+.vscode/
+.idea/
+.DS_Store
+*.bak
+*.tmp
