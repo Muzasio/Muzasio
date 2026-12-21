@@ -1,5 +1,9 @@
 <p align="center">
+<<<<<<< Updated upstream
   <img width="100%" src="https://raw.githubusercontent.com/Muzasio/Muzasio/output/about-animated.svg?ts=50773605906" alt="About me: security reseacher focused on SOC and blue team, Python and Bash automation for Linux" />
+=======
+  <img width="100%" src="https://raw.githubusercontent.com/Muzasio/Muzasio/output/about-animated.svg?ts=50466677145" alt="About me: security researcher building open-source tools and AI-assisted automation for Linux" />
+>>>>>>> Stashed changes
 </p>
 
 <p align="center">
